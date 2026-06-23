@@ -1,7 +1,7 @@
 import Verificador_de_cpf
 import random
 import sys
-import os
+import subprocess
 
 def gerar_novo_cpf():
     nove_digitos = ''
